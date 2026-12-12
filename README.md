@@ -3,7 +3,7 @@
 Python analysis pipeline that estimates the **ion-recombination (collection) efficiency** of a
 parallel-plate ionization chamber in a pulsed proton beam, and compares it with measured data.
 The beam's 2-D charge distribution comes from a **Gafchromic film** exposure, which matters
-because recombination depends on the *local* charge density, not the average.
+because recombination depends on the local charge density.
 
 ## Method
 
