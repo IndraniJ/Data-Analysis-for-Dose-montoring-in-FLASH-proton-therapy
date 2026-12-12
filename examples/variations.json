@@ -1,0 +1,10 @@
+[
+  {"name": "pixel_size",   "param": "pixel_area_cm2", "rel_low": -0.10,   "rel_high": 0.10},
+  {"name": "air_density",  "param": "density_g_cm3",  "rel_low": -0.0054, "rel_high": 0.0054},
+  {"_comment": "EXAMPLE ONLY - replace with the ranges you used",
+   "name": "stopping_power", "param": "stopping_power", "rel_low": -0.01, "rel_high": 0.01},
+  {"_comment": "EXAMPLE ONLY - replace with the ranges you used",
+   "name": "gap_size",     "param": "gap_cm",         "rel_low": -0.01,   "rel_high": 0.01},
+  {"_comment": "EXAMPLE ONLY - replace with the ranges you used",
+   "name": "free_electron_fraction", "param": "p",    "rel_low": -0.02,   "rel_high": 0.02}
+]

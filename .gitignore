@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+# Raw measurement data and generated results are not tracked
+data/*.csv
+data/*.jpg
+data/*.png
+results/
