@@ -28,9 +28,8 @@ because recombination depends on the local charge density.
 
 ```bash
 pip install -r requirements.txt
-# put IC_CYCLO.jpg and factory_data.csv in data/
-python -m ic_efficiency --setting q110_q70_sl40            # small and large gap + comparison
-python -m ic_efficiency --gap LG --alt-gap-cm 0.235        # one gap, with a systematic band
+python -m ic_efficiency --setting q110_q70_sl40            
+python -m ic_efficiency --gap LG --alt-gap-cm 0.235       
 python -m pytest
 ```
 
@@ -59,9 +58,7 @@ Useful flags: `--setting` (quadrupole preset), `--gap SG|LG|both`, `--exclude`, 
 
 ## Results
 
-_Add your figures here, e.g. `![efficiency](docs/efficiency.png)`, and a 2–3 sentence summary
-(gain, gap size, efficiency at the highest charge, agreement with the measured data)._
-
+To do
 ## Structure
 
 ```
@@ -71,5 +68,8 @@ tests/           unit tests (model limits, normalisation, fit recovery)
 
 ## References
 
-- TODO: cite the Boag model papers and the source of the electron-term coefficients in `boag.py`.
-- TODO: cite the Gafchromic film calibration.
+Boag JW, Hochhäuser E, Balk OA. The effect of free-electron collection on the recombination correction to ionization measurements of pulsed radiation. Phys Med Biol. 1996 May;41(5):885-97. doi: 10.1088/0031-9155/41/5/005.
+
+J. Sorriaux, A. Kacperek, S. Rossomme, J.A. Lee, D. Bertrand, S. Vynckier, E. Sterpin,
+Evaluation of Gafchromic® EBT3 films characteristics in therapy photon, electron and proton beams,
+Physica Medica,Volume 29, Issue 6,2013,Pages 599-606,ISSN 1120-1797,https://doi.org/10.1016/j.ejmp.2012.10.001.
