@@ -56,9 +56,7 @@ Useful flags: `--setting` (quadrupole preset), `--gap SG|LG|both`, `--exclude`, 
 `factory_data.csv` columns used: `IC_CYCLO_HV`, `IC_POSITION`, `Q1C`, `Q2C`, `SL1E`,
 `FILE_NUMBER`, `BEAM_STOP`, `IC_CYCLO_{SG,LG}`, `IC_CYCLO_{SG,LG}_TO_BS`.
 
-## Results
 
-To do
 ## Structure
 
 ```
